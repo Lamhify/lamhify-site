@@ -1,0 +1,17 @@
+{
+  "name": "Lamhify — Web OS & HTML5 Games",
+  "short_name": "Lamhify",
+  "description": "Free browser-based HTML5 Web Operating Systems and lightweight web games. No download or installation required.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

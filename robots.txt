@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lamhify.github.io/lamhify-site/sitemap.xml
